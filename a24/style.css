@@ -1,0 +1,17 @@
+.main{
+    width: 200px;
+    height: 200px;
+    /* background-image: linear-gradient(red,green,blue,yellow); */
+    /* background-image: radial-gradient(pink,purple,rgb(119, 119, 211)); */
+    /* background-image: linear-gradient(to bottom right, red, blue); */
+    background-image: url('https://greggvanourek.com/wp-content/uploads/2023/08/Nature-path-by-water-trees-and-mountains-AdobeStock_291242770-scaled.jpeg');
+    background-size: cover;
+    /* background-size: contain;
+    background-repeat: no-repeat; */
+    background-position: right;
+    border: 1px solid red;
+}
+/* img{
+    height: 200px;
+    width: 500px;
+} */

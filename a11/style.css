@@ -1,0 +1,15 @@
+.main{
+    background-color: red;
+}
+ul, li{
+    /* display: inline-block; */
+    /* display: flex; */
+    list-style-type: none;
+}
+li{
+    display: flex;
+}
+ul{
+    display: flex;
+    gap:20px;
+}

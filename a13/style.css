@@ -1,0 +1,9 @@
+div{
+    border: 1px solid red;
+    width: 200px;
+    height: 300px;
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    overflow: auto;
+
+}

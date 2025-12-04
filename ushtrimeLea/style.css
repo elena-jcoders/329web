@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 300px;
+    height: 300px;
+    border: 2px solid red;
+    padding: 30px 50px 70px 40px;
+    /* top, right, bottom, left */
+    margin: 30px;
+    float: right;
+}
+/* p{
+    background-color: blue;
+} */
+div p{
+    background-color: pink;
+}
+div > p {
+    background-color: blueviolet;
+}
+div +p{
+    background-color: aqua;
+}
+#par1{
+    background-color: brown;
+}
+.p1{
+    background-color: chartreuse;
+}
+.section1{
+    width: 200px;
+    height: 200px;
+    border: 1px solid;
+    margin-top: 50px;
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    overflow: auto;
+    float: left;
+}

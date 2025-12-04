@@ -1,0 +1,23 @@
+/* *{
+  background-color: blue!important;  
+} */
+/* html, body edhe p */
+
+p{
+    color:red;
+    background-color: aqua;
+}
+/* p - selektori */
+
+div, p, h1{
+    background-color: bisque;
+}
+/* div > p */
+div p{
+    background-color: red;
+}
+
+div + p{
+    /* p behet pjese e divit */
+    background-color: purple;
+}

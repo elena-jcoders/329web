@@ -1,0 +1,38 @@
+*{
+    padding: 0; margin: 0;
+}
+
+.main{
+    width: 100vw;
+    /* vw - me nxon komplet gjonesin e faqes */
+    height: 100vh;
+    /* vh - e nxen komplet height e faqes  */
+    background-color: aqua;
+    display: flex;
+    /* display flex i caktohet prindit per mi bo
+    elementet inline brenda tij */
+    /* gap:50px; */
+    align-items: center; 
+    /* align-items: vlen per vertikalisht */
+    justify-content: center;
+    /* justify-content vlen per horizontalisht */
+    justify-content: end;
+    /* end-  i vendos ne fund te faqes */
+    justify-content: start;
+    /* start - me vendos ne fillim */
+    justify-content: space-between;
+    justify-content: space-evenly;
+    /* jep hapsire edhe jashta elementeve */
+    justify-content: space-around;
+    /* hapsira anash elementeve osht sa gjysma mes tyre */
+    align-items: center;
+
+}
+.box1, .box2{
+    background-color: blueviolet;
+    height: 50%;
+    width: 40%;
+    /* display: inline-block; */
+    align-self: flex-start;
+    
+}
